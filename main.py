@@ -18,6 +18,21 @@ quotes = [
         "id":3,
         "text":"The journey itself is the reward.",
         "author":"Chinese Proverb"
+    },
+    {
+        "id":4,
+        "text":"A ship in harbor is safe, but that is not what ships are built for.",
+        "author":"John A. Shedd"
+    },
+    {
+        "id":5,
+        "text":"Adventure is worthwhile.",
+        "author":"Aesop"
+    },
+    {
+        "id":6,
+        "text":"To travel is to live.",
+        "author":"Hans Christian Andersen"
     }
 ]
 
